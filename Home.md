@@ -1,1 +1,11 @@
-Welcome to the project wiki!
+# 1조 - OTT 비교 사이트
+
+## 소개
+
+
+
+
+
+## 진행 상황
+
+- [ ] 팀원 마다 기초 공부 해오기 
