@@ -30,5 +30,5 @@
 <br>
 
 
-- [ x ] FrontEnd - HTML,CSS 깊게 공부 (9월 15일 ~ 9월 22일)
-- [ x ] BackEnd - 기초적인 HTML,CSS 및 JS 공부 (9월 15일 ~ 9월 22일) 
+- [x] FrontEnd - HTML,CSS 깊게 공부 (9월 15일 ~ 9월 22일)
+- [x] BackEnd - 기초적인 HTML,CSS 및 JS 공부 (9월 15일 ~ 9월 22일) 
