@@ -2,7 +2,7 @@
 
 ## 01. 소개
 
-<br>
+
 
 > 사용자의 취향의 맞는 OTT 플랫폼를 찾게 해주는 사이트
 
@@ -14,7 +14,7 @@
 <br>
 
 ## 02. 기능
-<br>
+
 
   + 검색창에 사용자가 원하는 영화 혹은 드라마 검색하면 아래에 OTT 플랫폼들이 나오고 가격 및 검색한 자료의 비슷한 장르로 플랫폼만의 추천목록 생성해서 보여줍니다.
 
@@ -25,7 +25,8 @@
 ---
 <br>
 
-## 03. 조원 역할
+## 03. 조원 역할 
+
 
 ### FrontEnd - 김민석, 김승연, 최재욱 (Stack - HTML, CSS, JavaScript)
 ### BackEnd - 김경영, 이진영 (Stack - Node.js, mongoDB or mySQL)
@@ -33,11 +34,11 @@
 
 <br>
 
-## [04. 진행 상황](https://github.com/KyoungYoung/project/wiki/%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9)
+## 04. 진행 상황
 
-<br>
+[진행 상황 페이지 이동](https://github.com/KyoungYoung/project/wiki/%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9)
 
-#### 1주차
+#### 1주차 
 - [x] FrontEnd - HTML,CSS 깊게 공부 (9월 15일 ~ 9월 21일)
 - [x] BackEnd - 기초적인 HTML,CSS 및 JS 공부 (9월 15일 ~ 9월 21일) 
 <br>
