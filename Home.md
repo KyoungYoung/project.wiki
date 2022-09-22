@@ -38,11 +38,11 @@
 
 [진행 상황 페이지 이동](https://github.com/KyoungYoung/project/wiki/%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9)
 
-#### 1주차 
+#### 1주 차 
 - [x] FrontEnd - HTML,CSS 깊게 공부 (9월 15일 ~ 9월 21일)
 - [x] BackEnd - 기초적인 HTML,CSS 및 JS 공부 (9월 15일 ~ 9월 21일) 
 <br>
 
-#### 2주차
+#### 2주 차
 - [ ] FrontEnd - 웹 페이지 디자인 구상 (9월 22일 ~ 9월 28일)
 - [ ] BackEnd - Node.JS 서버 테스트, Python으로 JustWatch 사이트 크롤링 연습 (9월 22일 ~ 9월 28일)
