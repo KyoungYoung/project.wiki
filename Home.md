@@ -44,5 +44,5 @@
 <br>
 
 #### 2주 차
-- [ ] FrontEnd - 웹 페이지 디자인 구상 (9월 22일 ~ 9월 28일)
-- [ ] BackEnd - Node.JS 서버 테스트, Python으로 JustWatch 사이트 크롤링 연습 (9월 22일 ~ 9월 28일)
+- [x] FrontEnd - 웹 페이지 디자인 구상 (9월 22일 ~ 9월 28일)
+- [x] BackEnd - Python으로 크롤링 연습 (9월 22일 ~ 9월 28일)
