@@ -36,7 +36,6 @@
 
 ## 04. 진행 상황
 
-[진행 상황 페이지 이동](https://github.com/KyoungYoung/project/wiki/%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9)
 
 #### 1주 차 
 - [x] FrontEnd - HTML,CSS 깊게 공부 (9월 15일 ~ 9월 21일)
