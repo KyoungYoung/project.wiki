@@ -48,8 +48,9 @@
 <br>
 
 #### 3주 차
-frontend
-- [ ]
-backend
+frontend (9월 29일 ~ 10월 5일)
+- [ ] 미정
+
+backend (9월 29일 ~ 10월 5일)
 - [ ] 셀레니움을 이용하여 OTT 사이트 정보 크롤링
-- [ ] backend - node.js 서버 만들고 ott 정보 갖고올 openAPI 연동
+- [ ] backend - node.js 서버 만들고 OTT 정보 갖고올 openAPI 연동
