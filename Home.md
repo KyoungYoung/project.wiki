@@ -48,5 +48,8 @@
 <br>
 
 #### 3주 차
-- [ ] frontend - 
+frontend
+- [ ]
+backend
+- [ ] 셀레니움을 이용하여 OTT 사이트 정보 크롤링
 - [ ] backend - node.js 서버 만들고 ott 정보 갖고올 openAPI 연동
