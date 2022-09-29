@@ -38,10 +38,15 @@
 
 
 #### 1주 차 
-- [x] FrontEnd - HTML,CSS 깊게 공부 (9월 15일 ~ 9월 21일)
-- [x] BackEnd - 기초적인 HTML,CSS 및 JS 공부 (9월 15일 ~ 9월 21일) 
+- [x] frontend - HTML,CSS 깊게 공부 (9월 15일 ~ 9월 21일)
+- [x] backend - 기초적인 HTML,CSS 및 JS 공부 (9월 15일 ~ 9월 21일) 
 <br>
 
 #### 2주 차
-- [x] FrontEnd - 웹 페이지 디자인 구상 (9월 22일 ~ 9월 28일)
-- [x] BackEnd - Python으로 크롤링 연습 (9월 22일 ~ 9월 28일)
+- [x] frontend - 웹 페이지 디자인 구상 (9월 22일 ~ 9월 28일)
+- [x] backend - Python으로 크롤링 연습 (9월 22일 ~ 9월 28일)
+<br>
+
+#### 3주 차
+- [ ] frontend - 
+- [ ] backend - node.js 서버 만들고 ott 정보 갖고올 openAPI 연동
