@@ -2,4 +2,4 @@
 
 ### 💡 [메인](https://github.com/KyoungYoung/project/wiki)
 ### 📚 주차별 진행 상황
-+ [1주 차]()
++ [1주 차](https://github.com/KyoungYoung/project/wiki/1%EC%A3%BC-%EC%B0%A8)
