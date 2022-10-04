@@ -4,4 +4,4 @@
 ### 📚 주차별 진행 상황
 + [📖 1주](https://github.com/KyoungYoung/project/wiki/%F0%9F%92%A1-1%EC%A3%BC-%EC%B0%A8)
 + [📖 2주](https://github.com/KyoungYoung/project/wiki/%F0%9F%92%A1-2%EC%A3%BC-%EC%B0%A8)
-+ [📖 3주](https://github.com/KyoungYoung/project/wiki/3%EC%A3%BC-%EC%B0%A8)
++ [📖 3주](https://github.com/KyoungYoung/project/wiki/%F0%9F%92%A1-3%EC%A3%BC-%EC%B0%A8)
