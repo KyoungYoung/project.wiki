@@ -26,8 +26,7 @@
 ## 03. 조원 역할 
 
 
-### FrontEnd - 김민석, 김승연, 최재욱 (Stack - HTML, CSS, JavaScript)
-### BackEnd - 김경영, 이진영 (Stack - Node.js, mongoDB or mySQL)
+### Fullstack - 김민석, 김승연, 최재욱 (Stack - HTML, CSS, JavaScript, Node.js(express.js))
 ---
 
 <br>
