@@ -7,3 +7,4 @@
 + [📖 3주](https://github.com/KyoungYoung/project/wiki/%F0%9F%93%96-3%EC%A3%BC-%EC%B0%A8)
 + [📖 4주](https://github.com/KyoungYoung/project/wiki/%F0%9F%93%96-4%EC%A3%BC-%EC%B0%A8) 
 + [📖 5주](https://github.com/KyoungYoung/project/wiki/%F0%9F%93%96-5%EC%A3%BC-%EC%B0%A8)
++ [📖 6주](https://github.com/KyoungYoung/project/wiki/%F0%9F%93%96-5%EC%A3%BC-%EC%B0%A8)
