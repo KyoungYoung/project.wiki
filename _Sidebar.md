@@ -10,7 +10,7 @@
 + [📖 6주](https://github.com/KyoungYoung/project/wiki/%F0%9F%93%96-6%EC%A3%BC-%EC%B0%A8)
 + [📖 7주](https://github.com/KyoungYoung/project/wiki/%F0%9F%93%96-7%EC%A3%BC-%EC%B0%A8)
 + [📖 8주](https://github.com/KyoungYoung/project/wiki/%F0%9F%93%96-8%EC%A3%BC-%EC%B0%A8)
-+ [📖 9주]()
++ [📖 9주](https://github.com/KyoungYoung/project/wiki/%F0%9F%93%96-9%EC%A3%BC-%EC%B0%A8)
 
 
 
