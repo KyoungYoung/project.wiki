@@ -23,10 +23,10 @@
 ---
 <br>
 
-## 03. 조원 역할 
+## 03. 팀원 및 사용 스택
 
 
-### Fullstack - 김민석, 김승연, 최재욱 (Stack - HTML, CSS, JavaScript, Node.js(express.js))
+### **김경영, 김민석, 김승연, 이진영, 최재욱** (HTML, CSS, JavaScript, Node.js(express.js))
 ---
 
 <br>
